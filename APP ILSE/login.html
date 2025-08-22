@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HíbrIx - Iniciar sesión</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="register-page">
+    <div class="form-background">
+      <p class="subtitle">Iniciar sesión</p>
+
+      <form class="form">
+        <label for="serie">Número de serie del producto</label>
+        <input type="text" id="serie" placeholder="Ej: 12345" required />
+
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" placeholder="Ej: abcde" required />
+
+        <button type="submit" class="btn">Iniciar sesión</button>
+      </form>
+
+      <footer class="footer">
+        ¡Bienvenido a Hybrix!
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    const loginForm = document.querySelector('.form');
+    
+    loginForm.addEventListener('submit', function(e){
+      e.preventDefault(); // evita que la página se recargue
+
+      const serie = document.querySelector('#serie').value;
+      const password = document.querySelector('#password').value;
+
+      const correctSerie = "12345";   // número de serie correcto
+      const correctPassword = "abcde"; // contraseña correcta
+
+      if(serie === correctSerie && password === correctPassword){
+        // Redirige a info.html si los datos son correctos
+        window.location.href = "info.html";
+      } else {
+        alert("Número de serie o contraseña incorrectos");
+      }
+    });
+  </script>
+</body>
+</html>
+
+

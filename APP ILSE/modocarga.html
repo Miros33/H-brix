@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HíbrIx - Modo de carga</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="modo-page">
+    <div class="form-background">
+
+      <!-- Imagen de la carita arriba -->
+      <img src="HIBRIX.png" alt="Hybrix" class="small-logo">
+
+      <!-- Título -->
+      <p class="info-title">Modo de carga</p>
+
+      <!-- Opciones de carga -->
+      <div class="options">
+        <div class="option-box option1" onmouseover="showText('op1')" onmouseout="hideText('op1')">
+          Carga mediante conexión
+        </div>
+        <div class="option-box option2" onmouseover="showText('op2')" onmouseout="hideText('op2')">
+          Carga mediante panel solar
+        </div>
+      </div>
+
+      <!-- Texto que aparece al pasar el mouse -->
+      <div class="option-text" id="op1-text" style="display:none;">
+        La batería portátil puede recargarse conectándola directamente a la red eléctrica mediante su cable de carga incluido. Este método ofrece rapidez y facilidad, ya que permite recuperar energía en cualquier toma de corriente convencional, garantizando que el vehículo esté siempre listo para su uso.
+      </div>
+      <div class="option-text" id="op2-text" style="display:none;">
+        Como alternativa sostenible, la batería también admite recarga a través de un panel solar compatible. Esta opción aprovecha la energía renovable del sol, lo que permite extender la autonomía del vehículo sin depender totalmente de la red eléctrica. Es ideal para situaciones en exteriores, viajes o zonas con acceso limitado a enchufes.
+      </div>
+
+      <!-- Soporte con flecha -->
+      <div class="modo-footer">
+        <span class="soporte-text">Soporte</span>
+        <a href="soporte.html"><img src="Group 6.png" alt="Ir a soporte" class="flecha"></a>
+      </div>
+
+      <!-- Footer estilo Hybrix -->
+      <div class="info-footer">
+        <p class="logo">HÍBRIX</p>
+        <div class="franja">
+          Más que energía: respaldo, sostenibilidad y confianza en cada trayecto
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    function showText(option) {
+      if(option === 'op1') document.getElementById('op1-text').style.display = 'block';
+      else if(option === 'op2') document.getElementById('op2-text').style.display = 'block';
+    }
+
+    function hideText(option) {
+      if(option === 'op1') document.getElementById('op1-text').style.display = 'none';
+      else if(option === 'op2') document.getElementById('op2-text').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
+
+
+

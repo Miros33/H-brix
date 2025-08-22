@@ -1,0 +1,288 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; color: #111; background: #f9fafb; }
+
+/* ---------------------------- */
+/* Página de inicio */
+.welcome {
+  text-align: center;
+  padding: 20px;
+  min-height: 100vh;
+  background: url("HIBRIX.png") no-repeat center 15%;
+  background-size: min(50vw, 320px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.welcome .subtitle {
+  margin-bottom: 40px;
+  font-size: 1.5rem;
+  color: #111;
+  font-weight: 400;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 60px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #a3c3be;
+  color: #111;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background .2s ease;
+}
+
+.btn:hover { background: #79e2d2; }
+
+.footer { font-size: 1.2rem; color: #999; }
+
+/* ---------------------------- */
+/* Registro 1 y 2 e iniciar sesión */
+.register-page, .login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: #f9fafb;
+}
+
+/* Fondo solo detrás del formulario */
+.form-background {
+  background: url("fondo.png") no-repeat center top;
+  background-size: 100%; /* ancho completo, altura proporcional */
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100vw;
+  margin: 0 auto;
+}
+
+.register-page .subtitle,
+.login-page .subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.form {
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form label {
+  text-align: left;
+  font-weight: 500;
+  color: #111;
+}
+
+.form input {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.register-page .btn,
+.login-page .btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #a3c3be;
+  color: #111;
+  border-radius: 20px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.register-page .btn:hover,
+.login-page .btn:hover { background: #79e2d2; }
+
+.register-page .footer,
+.login-page .footer {
+  margin-top: 100px; /* espacio grande entre botón y footer */
+  font-size: 1rem;
+  color: #999;
+}
+
+/* ---------------------------- */
+/* Información, Modo de carga y Soporte */
+.info-page, .modo-page, .soporte-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: #f9fafb;
+}
+
+.info-container, .modo-container, .soporte-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  max-width: 800px;
+}
+
+/* Imagen pequeña arriba */
+.small-logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* Título grande y centrado */
+.info-title {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Barras de Información */
+.info-item {
+  width: 100%;
+  margin: 10px 0;
+}
+
+.info-item span {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.bar {
+  width: 100%;
+  background-color: #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 30px;
+}
+
+.fill {
+  height: 100%;
+  background-color: #a3c3be;
+  color: #fff;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Datos de usuario */
+.user-info {
+  text-align: center;
+  margin: 40px 0;
+}
+
+/* Opciones de Modo de carga */
+.options {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.option-box {
+  padding: 20px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+  text-align: center;
+}
+
+.option1 { background-color: #a3c3be; color: #111; }
+.option2 { background-color: #79e2d2; color: #111; }
+.option-box:hover { opacity: 0.8; }
+
+/* Texto que aparece al pasar el mouse */
+.option-text {
+  max-width: 600px;
+  text-align: center;
+  margin: 15px 0 40px 0;
+  font-size: 1rem;
+  color: #111;
+}
+
+/* Soporte con flecha */
+.modo-footer, .soporte-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+
+.soporte-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Footer Hybrix */
+.info-footer {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.info-footer .logo {
+  font-size: 8rem;
+  font-weight: 700;
+  color: #a3c3be;
+  margin-bottom: 10px;
+}
+
+.info-footer .franja {
+  background-color: #a3c3be;
+  color: #fff;
+  padding: 50px;
+  font-size: 0.95rem;
+  border-radius: 8px;
+}
+
+/* ---------------------------- */
+/* Responsive */
+@media (max-width: 768px) {
+  .welcome { background-size: min(70vw, 260px); background-position: center 12%; }
+  .welcome .subtitle { font-size: 1.1rem; margin-bottom: 30px; }
+  .buttons { flex-direction: column; gap: 10px; margin-bottom: 40px; }
+  .btn { width: 100%; max-width: 280px; font-size: 1rem; padding: 12px 0; }
+  .form-background { padding: 30px 20px 60px 20px; }
+  .register-page .subtitle { font-size: 1.3rem; }
+  .form input { font-size: 0.95rem; padding: 8px 12px; }
+  .register-page .btn { font-size: 1rem; padding: 10px 0; }
+  .register-page .footer { font-size: 0.9rem; }
+  .info-title { font-size: 2.5rem; }
+  .option-box { padding: 15px 20px; font-size: 0.95rem; }
+}
+
+@media (max-width: 480px) {
+  .welcome { background-size: 60vw; background-position: center 10%; }
+  .welcome .subtitle { font-size: 1rem; margin-bottom: 25px; }
+  .btn { font-size: 0.95rem; padding: 10px 0; }
+  .form-background { padding: 25px 15px 50px 15px; }
+  .register-page .subtitle { font-size: 1.2rem; }
+  .form input { font-size: 0.9rem; padding: 7px 10px; }
+  .register-page .btn { font-size: 0.95rem; padding: 8px 0; }
+  .register-page .footer { font-size: 0.85rem; }
+  .info-title { font-size: 2rem; }
+  .option-box { padding: 12px 15px; font-size: 0.9rem; }
+}
+
+
+
+
+
+
